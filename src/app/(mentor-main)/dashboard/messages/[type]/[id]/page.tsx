@@ -182,7 +182,7 @@ const MentorMessagesId = () => {
               />
               <div>
                 <h2 className="font-medium">{profile.name}</h2>
-                <p className="text-sm text-white">{profile.email}</p>
+                <p className="text-sm text-blue-100">Student</p>
               </div>
             </div>
           )}
