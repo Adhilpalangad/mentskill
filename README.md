@@ -1,12 +1,7 @@
 <div align="center">
 
 ```
-██████╗ ███████╗███████╗██╗  ██╗██╗██╗     ██╗
-██╔══██╗██╔════╝██╔════╝██║ ██╔╝██║██║     ██║
-██████╔╝█████╗  ███████╗█████╔╝ ██║██║     ██║
-██╔══██╗██╔══╝  ╚════██║██╔═██╗ ██║██║     ██║
-██║  ██║███████╗███████║██║  ██╗██║███████╗███████╗
-╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═╝╚═╝╚══════╝╚══════╝
+
 ```
 
 ### **AI-Powered Career Advisor Platform**
@@ -22,9 +17,9 @@
 
 ---
 
-## ✦ What is ReSkill?
+## ✦ What is MENTSKILL?
 
-**ReSkill** is an intelligent, full-stack career advisory platform that combines AI agents, real-time voice coaching, 3D visual roadmaps, and live mentor sessions — all personalized to your unique career trajectory.
+IT is an intelligent, full-stack career advisory platform that combines AI agents, real-time voice coaching, 3D visual roadmaps, and live mentor sessions — all personalized to your unique career trajectory.
 
 Whether you're pivoting industries, climbing the ladder, or breaking into tech from scratch — ReSkill gives you the tools, the intel, and the human connection to actually get there.
 
