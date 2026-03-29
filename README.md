@@ -71,7 +71,7 @@ ReSkill surfaces the *right* content — blogs, papers, YouTube channels, commun
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                        ReSkill Platform                      │
+│                        MENTSKILL Platform                      │
 ├─────────────────────────────────────────────────────────────┤
 │                                                             │
 │   Next.js App Router                                        │
@@ -107,7 +107,7 @@ ReSkill surfaces the *right* content — blogs, papers, YouTube channels, commun
 ## ✦ Project Structure
 
 ```
-reskill/
+mentskill/
 ├── app/
 │   ├── (auth)/
 │   │   ├── login/
@@ -162,7 +162,7 @@ reskill/
 
 ## ✦ Agent Architecture
 
-ReSkill's AI advisor is built as a **multi-step agent loop** using the Vercel AI SDK with custom MCP tool bindings.
+MENTkill's AI advisor is built as a **multi-step agent loop** using the Vercel AI SDK with custom MCP tool bindings.
 
 ```typescript
 // lib/agents/career-agent.ts
@@ -228,8 +228,8 @@ ReSkill uses **Model Context Protocol** to connect agents to external services a
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/reskill.git
-cd reskill
+git clone https://github.com/yourusername/menskill.git
+cd mentskill
 
 # Install dependencies
 pnpm install
